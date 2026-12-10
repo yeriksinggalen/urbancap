@@ -8,7 +8,8 @@
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini-Vision%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
   <img alt="BMKG" src="https://img.shields.io/badge/BMKG-Cuaca-0EA5E9?style=for-the-badge">
-  <img alt="Studi Kasus" src="https://img.shields.io/badge/Studi%20Kasus-BUKU%20SIM-0F766E?style=for-the-badge&logo=bookstack&logoColor=white">
+  <img alt="Lisensi" src="https://img.shields.io/badge/Lisensi-MIT-16A34A?style=for-the-badge">
+    <img alt="Studi Kasus" src="https://img.shields.io/badge/Studi%20Kasus-BUKU%20SIM-0F766E?style=for-the-badge&logo=bookstack&logoColor=white">
 </p>
 
 <p align="center">
@@ -139,6 +140,10 @@ Repositori ini dipakai sebagai studi kasus dalam buku **Sistem Informasi Manajem
 ```text
 Yerik Afrianto Singgalen. (2026). UrbanCap: Portal Smart Tourism Kota Tua dan Jakarta Berbasis Analisis CCTV dan AI [Perangkat lunak]. GitHub. https://github.com/yeriksinggalen/urbancap
 ```
+
+## ⚖️ Lisensi
+
+Dirilis di bawah [Lisensi MIT](LICENSE). Anda bebas memakai, memodifikasi, dan membagikan kode ini, termasuk untuk pembelajaran, asalkan mencantumkan nama pengembang dan menyertakan teks lisensi.
 
 ## 👤 Pengembang
 

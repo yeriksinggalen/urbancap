@@ -13,6 +13,15 @@
 </p>
 
 <p align="center">
+  <a href="https://yeriksinggalen.github.io/karya-inovasi/urbancap/"><img alt="Coba Versi Online" src="https://img.shields.io/badge/Coba%20Versi%20Online-Buka%20Aplikasi-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <b>Versi online:</b> <a href="https://yeriksinggalen.github.io/karya-inovasi/urbancap/">https://yeriksinggalen.github.io/karya-inovasi/urbancap/</a><br>
+  <sub>Simulasi interaktif di portal Karya Inovasi, dapat dibuka langsung di peramban tanpa instalasi dan tanpa login.</sub>
+</p>
+
+<p align="center">
   <b>Portal smart tourism Kota Tua & Jakarta: analisis keramaian CCTV dengan Gemini AI, cuaca BMKG, chatbot Jack, dan dashboard eksekutif untuk pemangku kebijakan.</b>
 </p>
 
